@@ -1,0 +1,18 @@
+ELIXIR AUDITS - SITE CHECK  2026-12-09
+==================================================
+
+Pages in sitemap: 74
+
+!! BROKEN LINKS
+
+  403  https://gipc.gov.gh/ghana-investment-promotion-centre-gipc-now-an-authority/
+  403  https://gipc.gov.gh/parliament-passes-ghana-investment-promotion-authority-gipa-bill/
+  404  https://www.icagh.org/wp-content/uploads/2021/06/INSTITUTE-OF-CHARTERED-ACCOUNTANTS-GHANA-ACT-2020.-ACT-1058.pdf
+
+TITLE OVER 65 CHARS
+
+  68 chars  https://www.elixiraudits.com/insights/2027-budget-review/
+
+==================================================
+Pages checked: 74   Links: 238   Images: 50
+Blocking-issue categories triggered: 1
